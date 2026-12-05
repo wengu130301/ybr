@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一章 · 异邦于黎明之下</title>
+<style>
+  :root{--gold:#e6c98a;--paper:#f3ead6;--serif:"Noto Serif SC","Songti SC","STSong",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{font-family:var(--sans);color:var(--paper);background:#0a0d14;overflow:hidden}
+  .stage{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+  .bg{position:absolute;inset:-20px;background:url("assets/castle.jpg") center/cover no-repeat;filter:blur(10px) brightness(.5);transform:scale(1.08)}
+  .veil{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,12,20,.35),rgba(5,8,13,.92))}
+  .content{position:relative;z-index:1}
+  .chapter{font-size:11px;letter-spacing:.5em;color:rgba(230,201,138,.7);margin-bottom:22px}
+  h1{font:600 clamp(34px,6vw,68px)/1.3 var(--serif);letter-spacing:.12em;background:linear-gradient(180deg,#fff8e8,#e6c98a 55%,#b98f4d);-webkit-background-clip:text;background-clip:text;color:transparent}
+  p{margin-top:20px;font:400 15px/2 var(--serif);letter-spacing:.12em;color:rgba(243,234,214,.7)}
+  .back{display:inline-block;margin-top:36px;padding:12px 34px;border:1px solid rgba(230,201,138,.35);color:var(--gold);text-decoration:none;font:400 14px/1 var(--serif);letter-spacing:.24em;transition:background .25s,border-color .25s}
+  .back:hover{background:rgba(230,201,138,.12);border-color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="bg"></div><div class="veil"></div>
+  <div class="content">
+    <div class="chapter">CHAPTER 1 · GAME ENTRY</div>
+    <h1>第一章 · 黎明之下</h1>
+    <p>这里是 game1-1.html 的占位页面。<br>把正式游戏内容放到本文件即可从首页进入。</p>
+    <a class="back" href="index.html">返回首页</a>
+  </div>
+</div>
+</body>
+</html>
